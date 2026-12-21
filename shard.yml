@@ -1,0 +1,10 @@
+name: ara3227
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Jewelry Stock Keeper — tracks sterling silver stock cover, reorder point and order size for a jewelry workshop (ARA 3227, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3227:
+    main: src/main.cr
